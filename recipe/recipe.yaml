@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: inspect-ai
-  version: "0.3.293"
+  version: "0.3.294"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/inspect_ai-${{ version }}.tar.gz
-  sha256: b18e0331a2c4ff8e63c955d2a852bfa3bc3d9c75fdd35ad52dcc4c6078aeb0eb
+  sha256: 454e07c82eeccbad26012c6e76bd11f0f88556825afb3bc3a8b5393204c9dfaf
 
 build:
   number: 0
